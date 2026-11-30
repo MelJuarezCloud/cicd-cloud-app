@@ -18,7 +18,7 @@ Después de cada `vercel deploy`, el mismo job consulta la URL desplegada y su `
 - Desarrollo: run en `dev` posterior al PR #21, Deploy Dev en verde con `Smoke test correcto` (38 s).
 
 ## 4. Health Check programado (GitHub Actions)
-- Workflow: `.github/workflows/health.yml`, cada 30 minutos y de forma manual.
+- Workflow: `.github/workflows/health.yml`, configurado cada 30 minutos y también de forma manual.
 - Consulta `$SITE_URL/health.json`, escribe el resumen del resultado y falla si el código HTTP no es 200 o la respuesta no contiene `"status": "ok"`.
 
 Ejecución manual de verificación:
@@ -31,6 +31,8 @@ Ejecución manual de verificación:
 | Tiempo de respuesta | 0.243 s |
 | Duración del run | 8 s (job de verificación: 2 s) |
 | Resultado | Success |
+
+Ejecuciones programadas observadas: #3 (23/11/2026, 22:22, 7 s) y #4 (24/11/2026, 09:04, 8 s), ambas en verde. GitHub no garantiza la hora exacta de las ejecuciones programadas y puede retrasarlas u omitirlas en horas de alta carga, así que la frecuencia efectiva fue menor que los 30 minutos configurados. La medición continua la hace UptimeRobot (sección 5).
 
 Nota técnica: el primer intento de publicar este workflow quedó en una carpeta anidada (`.github/workflows/.github/workflows/`) y GitHub no lo listaba en Actions. Se corrigió moviéndolo a `.github/workflows/health.yml` (PR #24, #25 y #26). Ver el informe de fallas.
 
