@@ -62,17 +62,21 @@ En Vercel (plan Hobby), las acciones *Instant Rollback* y *Promote to Production
 
 # Reporte de Disponibilidad y Monitoreo - Fase 4
 
-**Proyecto:** `cicd-cloud-app` (GitHub Actions + Vercel + UptimeRobot), Grupo SN_#3, ESIT.  
-**Dueño del Monitoreo y Vercel:** Carlos Armando Martínez Chicas  
-**Fecha de corte:** 30/11/2026  
+* **Proyecto:** `cicd-cloud-app` (GitHub Actions + Vercel + UptimeRobot), Grupo SN_#3, ESIT.
+* **Dueño del Monitoreo y Vercel:** Carlos Armando Martínez Chicas
+* **Fecha de corte:** 30/11/2026
 
-## 1. Ventana de Medición y Totales Verificables
-* **Ventana evaluada:** Del 23/11/2026 (00:00 CST) al 30/11/2026 (21:00 CST) — 7 días completos y 21 horas.
-* **Minutos totales en ventana:** `11,340 minutos`
-* **Caídas registradas (Downtime):** `0 minutos` (0 incidentes críticos reportados por UptimeRobot).
-* **Porcentaje de disponibilidad (Uptime):** `100.00%`
-* **Fórmula aplicada:**
-  $$\text{Disponibilidad (\%)} = \left( \frac{\text{Minutos Totales} - \text{Minutos de Caída}}{\text{Minutos Totales}} \right) \times 100 = \left( \frac{11340 - 0}{11340} \right) \times 100 = 100\%$$
+## 1. Métricas de Disponibilidad en UptimeRobot
+* **URL Monitoreada:** `https://cicd-cloud-app.vercel.app/health.json`
+* **Estado Actual:** Up (En línea, con 12 días y 20 horas continuas de estabilidad previa registrada).
+* **Disponibilidad Últimos 7 días:** 100% (0 incidentes, 0 minutos de caída).
+* **Disponibilidad Últimos 30 días:** 99.993% (1 incidente registrado, con un tiempo total de inactividad de solo 1 minuto y 10 segundos).
+
+## 2. Rendimiento y Tiempos de Respuesta
+* **Tiempo de Respuesta Promedio:** ~82 ms
+* **Tiempo de Respuesta Mínimo:** 44 ms
+* **Tiempo de Respuesta Máximo:** 119 ms
+* **Región de Monitoreo:** Europa / Global
 * **Fuente verificable:** Exportación y panel público de UptimeRobot ([https://stats.uptimerobot.com/Q1qTSi88fy](https://stats.uptimerobot.com/Q1qTSi88fy)) con sondeos HTTP GET cada 5 minutos hacia `/health.json`.
 * **Justificación de variación respecto a Fase 3:** En la Fase 3 la medición cubría únicamente las primeras horas posteriores a la activación inicial del monitor; en esta Fase 4 se consolida una ventana continua de más de 7 días sobre el dominio canónico de producción sin interrupciones de red ni bloqueos de autenticación.
 
