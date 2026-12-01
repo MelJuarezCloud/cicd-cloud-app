@@ -64,4 +64,4 @@ Durante la Fase 3 se validaron los flujos de despliegue continuo, se analizaron 
 * **v1.3.0 -> v1.4.0:** Despliegue automatizado mediante GitHub Actions (rama `main`) validando exitosamente el campo de versión en `/health.json`.
 
 ## 4. Conclusión
-El sistema ha demostrado alta disponibilidad y estabilidad continua bajo el flujo de CI/CD implementado, respondiendo de manera óptima a las peticiones de verificación de estado.
+El sistema ha demostrado alta disponibilidad y estabilidad continua bajo el flujo de CI/CD implementado, respondiendo de manera óptima a las peticiones de verificación de estado..
