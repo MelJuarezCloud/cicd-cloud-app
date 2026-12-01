@@ -49,7 +49,9 @@ Lectura honesta de los resultados:
 - La ganancia en **minutos consumidos** viene de `paths-ignore` (los cambios solo de documentación ya no ejecutan el pipeline) y de `cancel-in-progress`.
 
 ## 5. Consumo del health check programado
-`health.yml` se ejecuta cada 30 minutos (≈ 48 veces al día). Cada ejecución dura unos 8 s en total, lo que suma alrededor de 6–7 minutos de runner por día. El repositorio es público, por lo que los minutos de Actions en runners estándar no tienen costo. Los workflows programados solo corren desde la rama por defecto (`main`).
+`health.yml` está configurado para ejecutarse cada 30 minutos (hasta ≈ 48 veces al día). Cada ejecución dura entre 7 y 8 s en total, de modo que, en el mejor caso, suma alrededor de 6–7 minutos de runner por día. El repositorio es público, por lo que los minutos de Actions en runners estándar no tienen costo. Los workflows programados solo corren desde la rama por defecto (`main`).
+
+Observación real: GitHub no garantiza la hora exacta de las ejecuciones programadas y puede retrasarlas u omitirlas en horas de alta carga. En las primeras 24 horas la pestaña Actions registró las ejecuciones programadas #3 (23/11/2026, 22:22) y #4 (24/11/2026, 09:04), ambas en verde (7 s y 8 s). La frecuencia efectiva fue, por tanto, menor que la configurada, y por eso el monitor externo de UptimeRobot (cada 5 minutos) es el que da la medición continua de disponibilidad.
 
 ## 6. Limitaciones y mejoras futuras
 - El health check de GitHub Actions consulta la URL de un despliegue concreto (variable `SITE_URL`). Debe actualizarse al dominio estable de producción cuando esté confirmado en Vercel (Settings → Domains).
