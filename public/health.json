@@ -1,1 +1,1 @@
-{ "status": "ok", "service": "cicd-cloud-app" }
+{ "status": "ok", "service": "cicd-cloud-app", "version": "1.4.0" } 
