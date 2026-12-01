@@ -46,3 +46,22 @@ Durante la Fase 3 se validaron los flujos de despliegue continuo, se analizaron 
 
 \- \*\*Página de Estado Pública:\*\* Habilitada para consulta en tiempo real en \[https://stats.uptimerobot.com/Q1qTSi88fy](https://stats.uptimerobot.com/Q1qTSi88fy).
 
+
+# Reporte de Disponibilidad - Fase 4 (cicd-cloud-app)
+
+## 1. Métricas de Disponibilidad en UptimeRobot
+* **URL Monitoreada:** `https://cicd-cloud-app.vercel.app/health.json`
+* **Estado Actual:** Up (En línea, con 12 días y 20 horas continuas de estabilidad previa registrada).
+* **Disponibilidad Últimos 7 días:** 100% (0 incidentes, 0 minutos de caída).
+* **Disponibilidad Últimos 30 días:** 99.993% (1 incidente registrado, con un tiempo total de inactividad de solo 1 minuto y 10 segundos).
+
+## 2. Rendimiento y Tiempos de Respuesta
+* **Tiempo de Respuesta Promedio:** ~82 ms
+* **Tiempo de Respuesta Mínimo:** 44 ms
+* **Tiempo de Respuesta Máximo:** 119 ms
+
+## 3. Registro de Despliegues y Cambios Clave
+* **v1.3.0 -> v1.4.0:** Despliegue automatizado mediante GitHub Actions (rama `main`) validando exitosamente el campo de versión en `/health.json`.
+
+## 4. Conclusión
+El sistema ha demostrado alta disponibilidad y estabilidad continua bajo el flujo de CI/CD implementado, respondiendo de manera óptima a las peticiones de verificación de estado.
