@@ -11,7 +11,7 @@ Alcance: configuración del pipeline que se entrega. Los datos marcados **[al co
 | GitHub (repositorio público) | Plan gratuito; minutos de Actions sin costo en runners estándar | Configuración del repositorio |
 | Runner de GitHub Actions | `ubuntu-latest` = imagen **ubuntu-26.04**, versión **20261122.9.1**; runner **2.338.2** | Log del job Lint → paso "Set up job" |
 | Vercel | Plan Hobby; dominio de producción único `cicd-cloud-app.vercel.app` | Vercel → Domains (captura del 30/11/2026) |
-| Vercel CLI | `vercel@latest` (sin versión fija); versión usada: **[completar]** | Log de un run de despliegue, paso "Extraer entorno de Vercel", primera línea ("Vercel CLI x.y.z") |
+| Vercel CLI | `vercel@latest` (sin versión fija); versión usada: **68.6.0** (run #119 en `dev`, 3/12/2026) | Log de un run de despliegue, paso "Extraer entorno de Vercel", primera línea ("Vercel CLI x.y.z") |
 | UptimeRobot | Plan gratuito; monitor HTTP(s) cada 5 minutos sobre `https://cicd-cloud-app.vercel.app/health.json` | Dashboard (captura del 30/11/2026) |
 | Versión de la aplicación | `1.4.0` (campo `version` de `public/health.json`) | `https://cicd-cloud-app.vercel.app/health.json` |
 
