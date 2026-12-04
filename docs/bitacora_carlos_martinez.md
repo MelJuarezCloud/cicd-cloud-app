@@ -148,6 +148,15 @@
 * `[https://github.com/user-attachments/assets/8ed29d96-1b77-492d-89ad-43eff848508a](https://github.com/user-attachments/assets/8ed29d96-1b77-492d-89ad-43eff848508a)` (1_4)
 * `[https://github.com/user-attachments/assets/e1c0902b-7285-4fce-be53-d63cbc15e3f3](https://github.com/user-attachments/assets/e1c0902b-7285-4fce-be53-d63cbc15e3f3)` (1_3)
 * `[https://github.com/user-attachments/assets/1f373373-e742-4f8e-9b2c-b1f0141178cd](https://github.com/user-attachments/assets/1f373373-e742-4f8e-9b2c-b1f0141178cd)` (1_2)
+* <img width="1328" height="620" alt="domain" src="https://github.com/user-attachments/assets/7a3a7e95-6d3e-45f8-acf5-75dd2db9bc14" />
+<img width="1326" height="718" alt="domain1" src="https://github.com/user-attachments/assets/7e967a26-c53e-4798-ac8f-501272dabd79" />
+<img width="1356" height="721" alt="domain2" src="https://github.com/user-attachments/assets/1cfc4c17-af9c-470c-80f1-91651d04612d" />
+<img width="1280" height="675" alt="monitor1" src="https://github.com/user-attachments/assets/5053ee08-1bec-4551-b8cd-7923be3d7eba" />
+<img width="1312" height="623" alt="healthcheck" src="https://github.com/user-attachments/assets/a68a4535-7e03-4dc9-9302-e91d239254d6" />
+<img width="1003" height="234" alt="rollback 1" src="https://github.com/user-attachments/assets/48381890-fd56-4e31-ae5b-a85bcf698f15" />
+<img width="1068" height="539" alt="rollback 2" src="https://github.com/user-attachments/assets/f122ef8f-e26d-472c-8003-e0b41bf1756f" />
+<img width="757" height="523" alt="rollback" src="https://github.com/user-attachments/assets/4956ace0-6454-4084-a447-6c4d20a05298" />
+
 
 
 
