@@ -139,15 +139,17 @@
 
 ## 🖼️ Referencias de Evidencias Fotográficas y Capturas
 
-* `[https://github.com/user-attachments/assets/3833534b-92ac-4fbf-8dc4-514d59f1abfb](https://github.com/user-attachments/assets/3833534b-92ac-4fbf-8dc4-514d59f1abfb)`
-* `[https://github.com/user-attachments/assets/b1b89e18-080b-4ca4-a9f9-75ad136cfd12](https://github.com/user-attachments/assets/b1b89e18-080b-4ca4-a9f9-75ad136cfd12)`
-* `[https://github.com/user-attachments/assets/79158566-c8a4-48a2-b56a-66ad9bd94960](https://github.com/user-attachments/assets/79158566-c8a4-48a2-b56a-66ad9bd94960)`
-* `[https://github.com/user-attachments/assets/5b1daa94-6468-449b-a715-ee95ff523c4e](https://github.com/user-attachments/assets/5b1daa94-6468-449b-a715-ee95ff523c4e)`
-* `[https://github.com/user-attachments/assets/591a4a3f-c03f-4a09-af66-01b3a1f6f46c](https://github.com/user-attachments/assets/591a4a3f-c03f-4a09-af66-01b3a1f6f46c)`
-* `[https://github.com/user-attachments/assets/cf5baa3b-d28c-473e-b0c8-a99cb66494ed](https://github.com/user-attachments/assets/cf5baa3b-d28c-473e-b0c8-a99cb66494ed)` (1_5)
-* `[https://github.com/user-attachments/assets/8ed29d96-1b77-492d-89ad-43eff848508a](https://github.com/user-attachments/assets/8ed29d96-1b77-492d-89ad-43eff848508a)` (1_4)
-* `[https://github.com/user-attachments/assets/e1c0902b-7285-4fce-be53-d63cbc15e3f3](https://github.com/user-attachments/assets/e1c0902b-7285-4fce-be53-d63cbc15e3f3)` (1_3)
-* `[https://github.com/user-attachments/assets/1f373373-e742-4f8e-9b2c-b1f0141178cd](https://github.com/user-attachments/assets/1f373373-e742-4f8e-9b2c-b1f0141178cd)` (1_2)
+<img width="512" height="228" alt="unnamed" src="https://github.com/user-attachments/assets/3833534b-92ac-4fbf-8dc4-514d59f1abfb" />
+<img width="512" height="175" alt="unnamed" src="https://github.com/user-attachments/assets/b1b89e18-080b-4ca4-a9f9-75ad136cfd12" />
+<img width="512" height="159" alt="unnamed" src="https://github.com/user-attachments/assets/79158566-c8a4-48a2-b56a-66ad9bd94960" />
+<img width="512" height="191" alt="unnamed" src="https://github.com/user-attachments/assets/5b1daa94-6468-449b-a715-ee95ff523c4e" />
+<img width="512" height="260" alt="unnamed" src="https://github.com/user-attachments/assets/591a4a3f-c03f-4a09-af66-01b3a1f6f46c" />
+<img width="1339" height="527" alt="1 5" src="https://github.com/user-attachments/assets/cf5baa3b-d28c-473e-b0c8-a99cb66494ed" />
+<img width="1328" height="569" alt="1 4" src="https://github.com/user-attachments/assets/8ed29d96-1b77-492d-89ad-43eff848508a" />
+<img width="1325" height="517" alt="1 3" src="https://github.com/user-attachments/assets/e1c0902b-7285-4fce-be53-d63cbc15e3f3" />
+<img width="1361" height="712" alt="1 2" src="https://github.com/user-attachments/assets/1f373373-e742-4f8e-9b2c-b1f0141178cd" />
+
+
 * <img width="1328" height="620" alt="domain" src="https://github.com/user-attachments/assets/7a3a7e95-6d3e-45f8-acf5-75dd2db9bc14" />
 <img width="1326" height="718" alt="domain1" src="https://github.com/user-attachments/assets/7e967a26-c53e-4798-ac8f-501272dabd79" />
 <img width="1356" height="721" alt="domain2" src="https://github.com/user-attachments/assets/1cfc4c17-af9c-470c-80f1-91651d04612d" />
