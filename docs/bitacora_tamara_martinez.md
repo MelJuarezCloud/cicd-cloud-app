@@ -168,3 +168,23 @@ Captura de la eliminación de la rama feature/pruebas-unitarias.
 
 
 
+Bitácora Fase 4 – Aseguramiento de Calidad y Documentación
+
+Fecha	Actividad realizada	Evidencia	Horas
+02/12/2026	Revisión de tareas asignadas para la fase de cierre. Identificación de ajustes pendientes en registros de pruebas y documentación técnica.	Lista de tareas T‑02, T‑03, T‑04 y T‑05.	2
+02/12/2026	Actualización de docs/final/anexos/log_pruebas_c6c7ce9.md. Se agregó la salida completa de pruebas, nombres de archivos ejecutados y resumen de Jest.	Registro actualizado con Tests: 16 passed, 16 total.	3
+03/12/2026	Creación de PR de documentación y validación de cambios realizados en la rama docs-evidencia-c6c7ce9.	PR #45.	2
+03/12/2026	Ejecución de npm audit y análisis de dependencias del proyecto. Identificación de vulnerabilidad reportada y documentación de hallazgos.	Archivo docs/final/informe_dependencias.md.	3
+03/12/2026	Elaboración de tabla de dependencias con clasificación por severidad, tipo y decisión de tratamiento.	Informe de dependencias completado.	2
+04/12/2026	Revisión del PR #42 correspondiente al manual de operación. Verificación de la sección “Cómo ejecutar las pruebas”.	Comentario agregado en el PR.	4
+04/12/2026	Ejecución de los comandos documentados: npm ci, npm run lint, npm test -- --coverage y npm run build. Validación de claridad de instrucciones.	Evidencia de pruebas correctas y comentario de revisión.	2
+04/12/2026	Elaboración de reflexión final del rol y cierre de actividades de la fase.	Reflexión final entregada.	2
+Resumen de actividades
+
+Durante la Fase 4 participé en la validación de pruebas, revisión de documentación y control de calidad de evidencias. Actualicé registros de pruebas, documenté dependencias mediante la ejecución de npm audit, revisé instrucciones de ejecución contenidas en el manual operativo y colaboré mediante Pull Requests para mantener la trazabilidad de cambios. Estas actividades contribuyeron al cierre ordenado del proyecto y al fortalecimiento de las prácticas de documentación y aseguramiento de calidad.
+
+Reflexión final
+
+Durante mi rol participé en la validación de pruebas y en la elaboración de documentación técnica para el proyecto. Verifiqué evidencia de ejecución, revisé resultados de pruebas y documenté información relacionada con dependencias y calidad del software. Esta experiencia me permitió fortalecer mis conocimientos en Git, Pull Requests y trabajo colaborativo mediante revisiones y correcciones controladas. También comprendí la importancia de que la documentación refleje fielmente los resultados obtenidos durante las pruebas. Aprendí a identificar y registrar hallazgos de forma clara para facilitar futuras revisiones. Considero que el proceso contribuyó a mejorar mis habilidades de aseguramiento de calidad y seguimiento de evidencias. En general, fue una experiencia útil para reforzar buenas prácticas de documentación y control de cambios en proyectos de desarrollo.
+
+
