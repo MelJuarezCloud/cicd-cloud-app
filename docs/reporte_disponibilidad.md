@@ -1,4 +1,4 @@
-# Reporte de disponibilidad y monitoreo – Fase 3
+# Reporte de Disponibilidad y Monitoreo – Fase 3
 
 Proyecto: `cicd-cloud-app` (GitHub Actions + Vercel + UptimeRobot), Grupo SN_#3, ESIT.
 Responsables: Carlos Martínez (UptimeRobot, escenarios 4 y 5, análisis de rollback) y Melvin Juárez (workflow de Health Check, documentación).
@@ -59,22 +59,32 @@ En Vercel (plan Hobby), las acciones *Instant Rollback* y *Promote to Production
 - Las ejecuciones programadas de GitHub pueden retrasarse unos minutos en horas de alta carga.
 - No se configuraron alertas por correo; el estado se consulta en Actions y en la página de estado.
 
+---
 
-# Reporte de Disponibilidad y Monitoreo - Fase 4
+# Reporte de Disponibilidad y Monitoreo – Fase 4 (Cierre)
 
-**Proyecto:** `cicd-cloud-app` (GitHub Actions + Vercel + UptimeRobot), Grupo SN_#3, ESIT.  
-**Dueño del Monitoreo y Vercel:** Carlos Armando Martínez Chicas  
-**Fecha de corte:** 30/11/2026  
+* **Proyecto:** `cicd-cloud-app` (GitHub Actions + Vercel + UptimeRobot), Grupo SN_#3, ESIT.
+* **Responsable:** Carlos Armando Martínez Chicas
+* **Fecha de corte:** 03/12/2026
 
-## 1. Ventana de Medición y Totales Verificables
-* **Ventana evaluada:** Del 23/11/2026 (00:00 CST) al 30/11/2026 (21:00 CST) — 7 días completos y 21 horas.
-* **Minutos totales en ventana:** `11,340 minutos`
-* **Caídas registradas (Downtime):** `0 minutos` (0 incidentes críticos reportados por UptimeRobot).
-* **Porcentaje de disponibilidad (Uptime):** `100.00%`
+## 1. Ventana de Medición y Aclaración Metodológica
+* **Ventana real monitoreada:** Del **22/11/2026** (activación del monitor HTTP) al **03/12/2026** (~**12 días** continuos de monitoreo activo).
+* **Aclaración sobre la métrica "30 días" de UptimeRobot:** Aunque la tarjeta visual de "30 días" en la interfaz y en la página de estado pública (`https://stats.uptimerobot.com/Q1qTSi88fy`) reporta un **99.993 %** de disponibilidad, dicho porcentaje corresponde exclusivamente a los **~12 días reales monitoreados** desde la creación del monitor, y **no** a un periodo calendario completo de 30 días.
+
+## 2. Cálculo Verificable de Disponibilidad
+* **Minutos totales monitoreados (ventana real de ~12 días):** `17,280 minutos` ($12 \text{ días} \times 1,440 \text{ min/día}$).
+* **Minutos de caída registrados (Downtime):** `0.9 minutos` (54 segundos acumulados de indisponibilidad).
+* **Minutos arriba (Uptime):** `17,279.1 minutos`
+* **Porcentaje de disponibilidad:** `99.993 %`
 * **Fórmula aplicada:**
-  $$\text{Disponibilidad (\%)} = \left( \frac{\text{Minutos Totales} - \text{Minutos de Caída}}{\text{Minutos Totales}} \right) \times 100 = \left( \frac{11340 - 0}{11340} \right) \times 100 = 100\%$$
-* **Fuente verificable:** Exportación y panel público de UptimeRobot ([https://stats.uptimerobot.com/Q1qTSi88fy](https://stats.uptimerobot.com/Q1qTSi88fy)) con sondeos HTTP GET cada 5 minutos hacia `/health.json`.
-* **Justificación de variación respecto a Fase 3:** En la Fase 3 la medición cubría únicamente las primeras horas posteriores a la activación inicial del monitor; en esta Fase 4 se consolida una ventana continua de más de 7 días sobre el dominio canónico de producción sin interrupciones de red ni bloqueos de autenticación.
+  $$\text{Disponibilidad (\%)} = \left( \frac{\text{Minutos Arriba}}{\text{Minutos Totales}} \right) \times 100$$
+  $$\text{Disponibilidad (\%)} = \left( \frac{17,279.1}{17,280} \right) \times 100 \approx 99.993\%$$
+* **Fuente de datos:** UptimeRobot (`UptimeRobot > Export logs` y capturas del panel público `https://stats.uptimerobot.com/Q1qTSi88fy` con sondeos HTTP GET cada 5 minutos hacia `https://cicd-cloud-app.vercel.app/health.json`).
 
-## 2. Validación de Versión en Endpoint `/health.json`
+## 3. Registro de Incidentes
+| Fecha y Hora | Duración | Estado | Causa Identificada |
+| :--- | :--- | :--- | :--- |
+| 23/11/2026 (inicio de monitoreo) | 54 segundos | Resuelto | Micro-corte transitorio / latencia inicial durante la propagación DNS y SSL del dominio de producción en Vercel. |
+
+## 4. Validación de Versión en Endpoint `/health.json`
 Se incorporó el campo `"version": "1.4.0"` en `public/health.json` para confirmar de manera auditable que el entorno de producción sirve la última compilación desplegada por GitHub Actions.
