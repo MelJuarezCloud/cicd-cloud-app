@@ -9,7 +9,7 @@ Proyecto de Estancia Profesional (ESIT, Grupo SN_#3). Pipeline de integración y
 - Producción: https://cicd-cloud-app.vercel.app
 - Estado del servicio (UptimeRobot): https://stats.uptimerobot.com/Q1qTSi88fy
 - Endpoint de salud: https://cicd-cloud-app.vercel.app/health.json
-- Versión estable: tag `v0.3.0`
+- Versión estable: tag `v0.4.0` (entrega final de la Fase 4)
 
 ## Arquitectura del pipeline
 ```
@@ -23,6 +23,10 @@ feature/* ──PR──► dev ──PR──► main
                           │
         Health Check programado + UptimeRobot (cada 5 min)
 ```
+
+Diagrama de la arquitectura final:
+
+![Arquitectura final CI/CD](docs/final/diagrama_arquitectura_cicd.png)
 
 El workflow principal es `.github/workflows/main.yml`:
 
@@ -51,6 +55,8 @@ Otros elementos del pipeline:
 
 ## Rollback
 Se revierte el PR defectuoso con el botón **Revert** de GitHub; se abre un PR de reversión que pasa por los mismos checks y, al fusionarse, el pipeline vuelve a desplegar la versión anterior. Procedimiento probado en la matriz de pruebas (escenario 6).
+
+Como alternativa rápida para producción, Vercel permite un **Instant Rollback** a un despliegue de producción anterior (probado en la prueba C4); solo cambia el dominio, por lo que después se debe revertir también el cambio en el repositorio. Detalle en el [manual de operación](docs/final/manual_operacion.md).
 
 ## Secretos y variables
 - Secretos de GitHub Actions: `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`. Sus valores nunca se escriben en el repositorio ni en los logs.
@@ -87,6 +93,13 @@ Requiere Node 22 o superior.
 - [Estándar de calidad y linter](docs/estandar-calidad-linter.md)
 - [Roles del equipo](docs/roles.md) y [comunicación](docs/comunicacion.md)
 - [Entregables finales](docs/final/README.md)
+- [Manual de operación](docs/final/manual_operacion.md)
+- [Diagrama de arquitectura final](docs/final/diagrama_arquitectura_cicd.png)
+- [Registro de versiones y configuración congelada](docs/final/registro_versiones.md)
+- [Informe de dependencias](docs/final/informe_dependencias.md)
+- [Glosario técnico](docs/final/glosario.md)
+- [Registro de tareas y trazabilidad de la Fase 4](docs/final/registro_tareas.md)
+- [Informe profesional final](docs/final/Informe_Profesional_Final_SN3.docx)
 
 ## Equipo
 | Integrante | Rol |
