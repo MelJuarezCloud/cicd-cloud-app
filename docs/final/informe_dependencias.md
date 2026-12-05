@@ -1,6 +1,6 @@
 # Informe de dependencias
 
-Resumen
+## Resumen
 
 Se ejecutó `npm audit` para evaluar el estado de seguridad de las dependencias utilizadas en el proyecto.
 
@@ -16,7 +16,7 @@ Durante la instalación de dependencias en la Fase 3, npm informó 27 vulnerabil
 
 | Paquete | Severidad | Tipo | Decisión |
 |----------|----------|----------|----------|
-| cross-spawn | Crítica | Dependencia transitiva de desarrollo | Revisar y actualizar mediante `npm audit fix` en una actualización controlada |
+| cross-spawn | Crítica | Dependencia transitiva de desarrollo | Revisar y actualizar mediante `npm audit fix` en una actualización controlada. |
 
 ## Detalle de la vulnerabilidad
 
@@ -25,8 +25,8 @@ Durante la instalación de dependencias en la Fase 3, npm informó 27 vulnerabil
 - Versión afectada: 7.0.0 - 7.0.6
 - Severidad: Crítica
 - Impacto:
-  - Command injection on Windows when spawning batch files.
-  - Argument injection on Windows mediante el uso de barras invertidas antes de comillas dobles.
+  - Command injection on Windows cuando se ejecutan archivos por lotes.
+  - Argument injection mediante el uso de barras invertidas antes de comillas dobles.
 - Recomendación de npm:
 
 ```bash
@@ -35,13 +35,13 @@ npm audit fix
 
 ## Evidencia
 
-Comando ejecutado:
+### Comando ejecutado
 
 ```bash
 npm audit
 ```
 
-Resultado:
+### Resultado obtenido
 
 ```text
 cross-spawn 7.0.0 - 7.0.6
@@ -58,18 +58,18 @@ npm audit fix
 
 ### Resultado de npm audit --omit=dev
 
-Comando ejecutado:
+**Comando ejecutado:**
 
 ```bash
 npm audit --omit=dev
 ```
 
-Resultado:
+**Resultado:**
 
 ```text
-[pegar aquí el resultado obtenido]
+Pendiente de verificación.
 ```
 
 ## Conclusión
 
-La auditoría identificó una vulnerabilidad crítica asociada a la dependencia transitiva `cross-spawn`. No se ejecutó `npm audit fix --force`, siguiendo las instrucciones de la actividad y evitando modificaciones automáticas que pudieran afectar la estabilidad del proyecto. Los resultados fueron documentados como evidencia del estado actual de las dependencias.
+La auditoría identificó una vulnerabilidad crítica asociada a la dependencia transitiva `cross-spawn`. No se ejecutó `npm audit fix --force`, siguiendo las instrucciones de la actividad y evitando modificaciones automáticas que pudieran afectar la estabilidad del proyecto. Los resultados fueron documentados como evidencia del estado actual de las dependencias y servirán como referencia para futuras actividades de mantenimiento y actualización.
