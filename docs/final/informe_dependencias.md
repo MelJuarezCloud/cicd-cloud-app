@@ -25,8 +25,8 @@ Durante la instalación de dependencias en la Fase 3, npm informó 27 vulnerabil
 - Versión afectada: 7.0.0 - 7.0.6
 - Severidad: Crítica
 - Impacto:
-  - Command injection on Windows cuando se ejecutan archivos por lotes.
-  - Argument injection mediante el uso de barras invertidas antes de comillas dobles.
+  - Command injection on Windows when spawning batch files.
+  - Argument injection on Windows mediante el uso de barras invertidas antes de comillas dobles.
 - Recomendación de npm:
 
 ```bash
@@ -47,7 +47,10 @@ npm audit
 cross-spawn 7.0.0 - 7.0.6
 Severity: critical
 cross-spawn: Command injection on Windows when spawning batch files
+https://github.com/advisories/GHSA-ghv9-86vm-4v8m
+
 fix available via npm audit fix
+
 node_modules/cross-spawn
 
 1 critical severity vulnerability
@@ -67,8 +70,7 @@ npm audit --omit=dev
 **Resultado:**
 
 ```text
-Pendiente de verificación.
-```
+found 0 vulnerabilities```
 
 ## Conclusión
 
