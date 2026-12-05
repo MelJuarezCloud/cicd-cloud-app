@@ -69,7 +69,20 @@ El rollback oficial del proyecto se hace con `git revert` desde GitHub, de modo 
 5. Si el problema está en producción: repite el procedimiento sobre el PR `dev → main` que llevó el cambio (el PR de reversión apunta a `main`), y después sincroniza `dev` con otro PR.
 6. Verifica la URL de producción y `/health.json`.
 
-**Rollback desde Vercel (alternativa)**: en el plan Hobby, *Instant Rollback* y *Promote to Production* aparecen deshabilitados en despliegues *Preview*. Su disponibilidad en un despliegue de *Producción* se valida en la tarea C4 y su resultado se anota en `docs/final/registro_tareas.md`. Mientras no esté confirmada, el procedimiento de referencia es el de `git revert`.
+**Rollback desde Vercel (alternativa rápida para producción)**
+
+Probado por Carlos Martínez (tarea C4, 3/12/2026) sobre un despliegue de **Producción**. En el plan Hobby, *Instant Rollback* y *Promote to Production* aparecen deshabilitados en despliegues *Preview*, pero sí funcionan en un despliegue de producción anterior.
+
+1. En Vercel, abre el proyecto `cicd-cloud-app` → **Deployments**.
+2. Elige un despliegue de **Producción** anterior que funcionaba (por ejemplo, uno cuyo commit conozcas por el PR fusionado a `main`).
+3. En el menú **⋯** elige **Instant Rollback**.
+4. En el cuadro "Assigning production domains" verás el dominio `cicd-cloud-app.vercel.app` y puedes escribir una nota (por ejemplo, "Prueba controlada C4"). Confirma.
+5. Vercel marca ese despliegue como "Current production deployment (rollback)". Comprueba la URL de producción y `/health.json` (la versión debe corresponder al despliegue elegido).
+6. Una vez resuelto el problema, devuelve producción al despliegue más reciente de `main` (en **Deployments**, sobre ese despliegue, usa la opción de promoverlo o de hacerle Instant Rollback) y vuelve a comprobar `/health.json`.
+
+Tiempos observados en la prueba C4 (Deploy Logs de Vercel): el despliegue de producción anterior (PR #31, 23/11/2026) tardó 3 s en construirse y el más reciente activo (PR #38, 30/11/2026) tardó 2 s. El cambio de dominio con Instant Rollback no genera un build nuevo y, según lo reportado en la prueba, tarda menos de 1 segundo; Vercel no lo registra en Activity en el plan Hobby, por lo que ese tiempo no fue medido. Tras la prueba, producción quedó en el despliegue del PR #38 y `/health.json` mostraba `"version": "1.4.0"` (verificado el 5/12/2026).
+
+Importante: este rollback solo cambia a qué despliegue apunta el dominio; el código en `main` sigue igual. Para dejar el repositorio consistente, también se debe revertir el cambio con el procedimiento de `git revert` de arriba.
 
 Prevención: mantener los Pull Request pequeños para que cada reversión sea sencilla.
 
@@ -112,8 +125,8 @@ Prevención: mantener los Pull Request pequeños para que cada reversión sea se
 | Lint en rojo | Lint → *Ejecutar linter (ESLint)* | Error de sintaxis o falta de punto y coma | Corregir la línea indicada |
 | Test en rojo | Test → *Ejecutar pruebas unitarias* | Una prueba falla; Jest muestra esperado y recibido | Corregir el código o la prueba |
 | Build en rojo | Build → *Compilar aplicación* | `ERROR: public/index.html no contiene el titulo del proyecto` o falta de archivo | Restaurar el título o el archivo |
-| Deploy en rojo | Deploy → *Desplegar a Vercel (con reintentos)* | "El deploy falló tras 3 intentos" (Vercel lento o secreto inválido) | Revisar secretos y estado de Vercel; reintentar una sola vez |
-| Smoke test falla | Deploy → mismo paso | La URL o `/health.json` no respondió o no contiene `"status": "ok"` | Revisar `public/health.json` y el despliegue |
+| Deploy en rojo | Deploy → pasos *Extraer entorno de Vercel*, *Compilar para Vercel* y el paso de despliegue que sigue | "El deploy falló tras 3 intentos" (Vercel lento o secreto inválido) | Revisar secretos y estado de Vercel; reintentar una sola vez |
+| Smoke test falla | Deploy → el paso final de despliegue y verificación (resumen del run: "Smoke test correcto") | La URL o `/health.json` no respondió o no contiene `"status": "ok"` | Revisar `public/health.json` y el despliegue |
 | Health Check en rojo | Health Check → *Consultar health.json* | Falta `SITE_URL`, código distinto de 200 o respuesta sin `"status": "ok"` | Abrir `SITE_URL/health.json` en el navegador |
 | Workflow no aparece en Actions | — | El archivo no está directamente en `.github/workflows/` | Revisar la ruta (incidente F4) |
 
