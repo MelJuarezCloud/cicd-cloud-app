@@ -12,7 +12,7 @@ Carpeta de los entregables de cierre del Proyecto 11 (CI/CD Cloud Económico par
 | Registro de versiones (configuración congelada) | `registro_versiones.md` | Melvin | Pendiente |
 | Tabla de dependencias | `informe_dependencias.md` | Tamara | Pendiente |
 | Registro de las 16 pruebas | `anexos/log_pruebas_c6c7ce9.md` | Tamara | Pendiente |
-| Glosario | `glosario.md` | Zuleima | Pendiente |
+| Glosario | `glosario.md` | Zuleima | listo | https://github.com/MelJuarezCloud/cicd-cloud-app/pull/41
 | Lista de verificación de entrega | `checklist_entrega.md` | Zuleima | Pendiente |
 | Registro de tareas | `registro_tareas.md` | Melvin | En curso |
 

@@ -15,6 +15,6 @@ Estado: escribir **Pendiente** o **Listo**. En "Enlace" pegar la ruta o URL del 
 | 9 | Dominio de producción y SITE_URL confirmados | Carlos | Pendiente | |
 | 10 | Registro de las 16 pruebas | Tamara | Pendiente | |
 | 11 | Tabla de dependencias (npm audit) | Tamara | Pendiente | |
-| 12 | Glosario | Zuleima | Pendiente | |
+| 12 | Glosario | Zuleima | Listo |https://github.com/cicd-cloud/cicd-cloud-app/pull/41|
 | 13 | Registro de tareas actualizado | Melvin | Pendiente | |
 | 14 | Coevaluación y autoevaluación entregadas | Todos | Pendiente | |
