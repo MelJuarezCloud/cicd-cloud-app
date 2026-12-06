@@ -71,7 +71,7 @@ npm audit --omit=dev
 
 **Resultado:**
 
-text
+```text
 found 0 vulnerabilities
 ```
 
