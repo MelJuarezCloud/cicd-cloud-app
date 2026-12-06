@@ -11,6 +11,8 @@ Durante la instalación de dependencias en la Fase 3, npm informó 27 vulnerabil
 - Fecha: 04/12/2026
 - npm: 11.19.1
 - Rama auditada: feature/t03-informe-dependencias
+- Node: v24.22.2
+- Commit auditado: 646b248
 
 ## Tabla de dependencias
 
