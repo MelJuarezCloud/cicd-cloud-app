@@ -1,0 +1,9 @@
+# Reflexión final – Melvin Juárez, Líder de Proyecto y Co-DevOps
+
+Liderar este proyecto me enseñó que un pipeline de CI/CD es tanto un trabajo técnico como un trabajo de coordinación. En lo técnico, lo que más valor tuvo fue que ningún cambio llega a `dev` ni a `main` sin Pull Request y sin los cuatro checks en verde: ese orden evitó que errores de formato, pruebas o build llegaran a producción, y además dejó trazabilidad de cada decisión. Entendí también por qué conviene que el rollback pase por las mismas puertas de calidad (`git revert`), y que el Instant Rollback de Vercel sirve como alternativa rápida pero no reemplaza el historial del repositorio.
+
+En lo humano, la Fase 4 fue la más exigente. Redistribuir las tareas de un integrante que salió, dar plazos claros y llevar un registro por tarea ayudó a que el equipo supiera qué se esperaba de cada uno. Aun así, aprendí que no basta con asignar: hay que verificar cada entrega antes de fusionarla. Varias veces tuve que revisar rutas incorrectas, filas duplicadas, enlaces equivocados y un PR que habría pisado archivos vigentes con versiones antiguas. Eso consumió tiempo que se pudo usar en la demo y en el informe.
+
+También cometí errores propios: dije que un PR seguía abierto cuando ya estaba fusionado, y la carpeta de entregables quedó en la raíz del repositorio por cómo la subí. Los corregí, los documenté en la bitácora y comprobé al final la estructura del repositorio.
+
+Si repitiera el proyecto, definiría desde el primer día el formato exacto de cada entregable (nombre, ruta y plantilla), pediría entregas parciales antes del plazo final y revisaría cada Pull Request contra una lista fija. También pondría los recordatorios y los plazos de revisión más temprano, para no concentrar el cierre en las últimas 48 horas. Me llevo de este proyecto un método de trabajo reproducible y la práctica de documentar con hechos, fechas y evidencias.

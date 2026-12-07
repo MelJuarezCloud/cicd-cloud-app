@@ -1,8 +1,10 @@
 # Registro de versiones y configuración congelada – Fase 4
 
 Proyecto: CI/CD Cloud Económico para Aplicaciones Web (Grupo SN_#3, ESIT).
+
 Responsable: Melvin Juárez. Revisión: Carlos Martínez.
-Alcance: configuración del pipeline que se entrega. Los datos marcados **[al congelar]** se anotan al crear el tag de entrega.
+
+Alcance: configuración del pipeline que se entrega. El código quedó congelado el 6/12/2026 en el commit de fusión `e9bd846` de `main` (PR #60), que lleva el tag `v0.4.0`. Los commits posteriores solo modifican documentación.
 
 ## 1. Plataformas y servicios
 
@@ -21,7 +23,7 @@ Alcance: configuración del pipeline que se entrega. Los datos marcados **[al co
 |---|---|---|
 | `actions/checkout` | v4 | `11d5960a326750d5838078e36cf38b85af677262` |
 | `actions/setup-node` | v4 (con `cache: npm`) | `49933ea5288caeca8642d1e84afbd3f7d6820020` |
-| `actions/upload-artifact` | v4 | **[al congelar]** (log del job Test o Build, paso "Set up job") |
+| `actions/upload-artifact` | v4 | No registrado (ver la nota 5 de la sección 7) |
 
 ## 3. Runtime y librerías
 
@@ -64,10 +66,10 @@ Dependencias directas: solo `devDependencies` (`jest`, `eslint`). La aplicación
 | Tag `v0.2.0` | `db73451` | Fase 2 |
 | Tag `v0.3.0` | `c6c7ce9` | Fase 3 |
 | `main` al iniciar la Fase 4 | `5f9eb12` | Fusión del PR #33 |
-| `main` al congelar | **[al congelar]** | |
-| `dev` al congelar | **[al congelar]** | |
-| Tag de entrega | **[al congelar]** | Ver la nota de numeración |
-| Ramas remotas tras la limpieza | **[al congelar]** | Solo `main`, `dev` y las activas |
+| `main` al congelar | `e9bd846` | Fusión de `dev` en `main` (PR #60), 6/12/2026 |
+| `dev` al congelar | Incluido en el PR #60 | Su última fusión previa es la del PR #52 (informe de dependencias) |
+| Tag de entrega | `v0.4.0` sobre `e9bd846` | Ver la nota de numeración |
+| Ramas remotas tras la limpieza | `main` y `dev` | Las ramas de trabajo se eliminan al fusionarse |
 
 **Nota de numeración.** Los tags de las fases son `v0.2.0` (Fase 2), `v0.3.0` (Fase 3) y el de entrega de la Fase 4 (`v0.4.0`). El campo `version` de `health.json` (`1.4.0`) es la versión de la aplicación desplegada y se maneja por separado; `package.json` conserva `1.0.0`. Esta equivalencia queda registrada aquí para evitar confusiones.
 
@@ -77,3 +79,4 @@ Dependencias directas: solo `devDependencies` (`jest`, `eslint`). La aplicación
 2. **Ganchos de commit sin dependencias.** `.husky/` y `commitlint.config.cjs` existen, pero `commitlint` y `husky` no están en `devDependencies`, por lo que la validación local de commits no se ejecuta. La convención se aplica por revisión en los Pull Request.
 3. **Despliegue desde Actions únicamente.** La integración Git nativa de Vercel está desconectada (ver `docs/deploy.md`).
 4. **`ubuntu-latest` ya resuelve a Ubuntu 26.04.** Está registrado arriba; los avisos de GitHub sobre acciones en Node 24 no afectan el resultado actual.
+5. **SHA de `actions/upload-artifact`.** Los logs revisados no mostraban el commit resuelto de esta acción; se registra solo su versión mayor (v4).
