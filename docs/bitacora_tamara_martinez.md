@@ -172,14 +172,17 @@ Bitácora Fase 4 – Aseguramiento de Calidad y Documentación
 
 Fecha	Actividad realizada	Evidencia	Horas
 02/12/2026	Revisión de tareas asignadas para la fase de cierre. Identificación de ajustes pendientes en registros de pruebas y documentación técnica.	Lista de tareas T‑02, T‑03, T‑04 y T‑05.	2
-02/12/2026	Actualización de docs/final/anexos/log_pruebas_c6c7ce9.md. Se agregó la salida completa de pruebas, nombres de archivos ejecutados y resumen de Jest.	Registro actualizado con Tests: 16 passed, 16 total.	3
-03/12/2026	Creación de PR de documentación y validación de cambios realizados en la rama docs-evidencia-c6c7ce9.	PR #45.	2
-03/12/2026	Ejecución de npm audit y análisis de dependencias del proyecto. Identificación de vulnerabilidad reportada y documentación de hallazgos.	Archivo docs/final/informe_dependencias.md.	3
-03/12/2026	Elaboración de tabla de dependencias con clasificación por severidad, tipo y decisión de tratamiento.	Informe de dependencias completado.	2
-04/12/2026	Revisión del PR #42 correspondiente al manual de operación. Verificación de la sección “Cómo ejecutar las pruebas”.	Comentario agregado en el PR.	4
-04/12/2026	Ejecución de los comandos documentados: npm ci, npm run lint, npm test -- --coverage y npm run build. Validación de claridad de instrucciones.	Evidencia de pruebas correctas y comentario de revisión.	2
-04/12/2026	Elaboración de reflexión final del rol y cierre de actividades de la fase.	Reflexión final entregada.	2
-05/12/2026 Actualización de informe de dependencias  
+02/12/2026	Actualización de docs/final/anexos/log_pruebas_c6c7ce9.md. Se agregó la salida completa de pruebas, nombres de archivos ejecutados y resumen de Jest.	Registro actualizado con Tests: 16 passed, 16 total.	
+03/12/2026	Ejecución de npm audit y análisis de dependencias del proyecto. Identificación de vulnerabilidad reportada y documentación de hallazgos.	Archivo docs/final/informe_dependencias.md.	
+03/12/2026	Elaboración de tabla de dependencias con clasificación por severidad, tipo y decisión de tratamiento.	Informe de dependencias completado.	
+04/12/2026	Revisión del PR #42 correspondiente al manual de operación. Verificación de la sección “Cómo ejecutar las pruebas”.	Comentario agregado en el PR.	
+04/12/2026	Ejecución de los comandos documentados: npm ci, npm run lint, npm test -- --coverage y npm run build. Validación de claridad de instrucciones.	Evidencia de pruebas correctas y comentario de revisión.	
+04/12/2026	Elaboración de reflexión final del rol y cierre de actividades de la fase.	Reflexión final entregada.	
+04/12/2026  Creación y fusión del PR de documentación. Validación de cambios realizados en la rama docs-evidencia-c6c7ce9.
+PR #45
+05/12/2026 | Actualización del informe de dependencias según revisión final | Informe actualizado | 205/12/2026
+Elaboración de reflexión final del rol y cierre de actividades de la fase.
+Reflexión final entregada (PR #48).
 
 Resumen de actividades
 
